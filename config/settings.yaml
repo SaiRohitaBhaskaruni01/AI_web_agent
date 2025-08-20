@@ -1,0 +1,9 @@
+site_url: "http://127.0.0.1:5057"
+username: "admin@example.com"
+password: "letmein"
+download_dir: "outputs/downloads"
+headless: true
+llm_model: "llama3.2:3b"
+export:
+  month: "July"
+  year: 2024

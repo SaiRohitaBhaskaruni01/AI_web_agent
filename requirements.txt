@@ -1,0 +1,15 @@
+playwright==1.46.0
+Flask==3.0.3
+python-dotenv==1.0.1
+PyYAML==6.0.2
+pandas==2.2.2
+requests==2.32.3
+
+# Orchestration
+autogen==0.7.6
+
+# LangChain family (all 0.3.x and compatible with langchain-ollama)
+langchain==0.3.27
+langchain-core==0.3.72
+langchain-community==0.3.27
+langchain-ollama==0.3.6

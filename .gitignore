@@ -1,0 +1,30 @@
+# OS / editors
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.ai-env/
+
+# Local config & secrets
+.env
+config/settings.local.yaml
+
+# Playwright & outputs
+playwright-report/
+test-results/
+blob-report/
+trace.zip
+outputs/downloads/
+outputs/logs/
+
+# Caches
+*.log
+*.tmp
+.cache/
